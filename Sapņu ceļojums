@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <title>Mans sapņu ceļojums – Amerika</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6f2ff;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkred;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        ul {
+            background-color: #ffffff;
+            padding: 10px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Mans sapņu ceļojums – Amerika</h1>
+
+    <h2>Ko es gribu redzēt?</h2>
+    <p>Es sapņoju apmeklēt Ameriku, jo tur ir daudz interesantu vietu un lielu pilsētu. Es gribētu redzēt Ņujorku un Losandželosu.</p>
+
+    <p>Amerikā ir arī skaisti dabas skati, piemēram, Lielais kanjons un nacionālie parki.</p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Grand_Canyon_view_from_Pima_Point_2010.jpg" alt="Lielais kanjons">
+
+    <h2>Ko es darītu tur?</h2>
+    <p>Es gribētu izstaigāt pilsētas, fotografēt un izmēģināt amerikāņu ēdienus.</p>
+
+    <ul>
+        <li>Apmeklēt Ņujorku</li>
+        <li>Redzēt Lielo kanjonu</li>
+        <li>Nogaršot burgerus</li>
+    </ul>
+
+    <p>Vairāk informācijas par Ameriku vari atrast šeit:
+        <a href="https://lv.wikipedia.org/wiki/Amerikas_Savienot%C4%81s_Valstis" target="_blank">
+            Wikipedia
+        </a>
+    </p>
+
+    <h2>Kāpēc es izvēlējos šo tēmu?</h2>
+    <p>Es izvēlējos šo tēmu, jo man patīk ceļot un es vienmēr esmu gribējis redzēt Ameriku savām acīm.</p>
+
+    <h2>Ko es mainīju ar CSS?</h2>
+    <p>Es mainīju fona krāsu, virsrakstu krāsas, teksta izmēru, attēla noapaļošanu un saraksta izskatu.</p>
+
+</body>
+</html>
